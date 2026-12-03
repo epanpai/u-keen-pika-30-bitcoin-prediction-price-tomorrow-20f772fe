@@ -13,7 +13,9 @@ then held the overnight $50.9k-$52k base. The Dec 2 close was
 $58,934.83, so the slide to the low was $8,080; a 38.2%
 Fibonacci retracement of that slide lands at $53,941, and with
 daily RSI at 20 the market is oversold enough for short-covering
-to carry price to that retracement by the Dec 6 close. The call
+to carry price to that retracement by the Dec 6 close. (Check:
+$58,934.83 - $50,855 = $8,079.83; 38.2% of $8,079.83 =
+$3,086.49; $50,855 + $3,086.49 = $53,941.49, rounded to $53,940.) The call
 names its invalidation plainly: a Dec 6 close below $50,855
 breaks the base and opens $48,000.
 
